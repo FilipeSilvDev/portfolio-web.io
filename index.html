@@ -3,97 +3,187 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Filipe Silveira — Analista e Desenvolvedor de Sistemas (Backend). Portfólio profissional." />
-  <link rel="shortcut icon" href="src/assets/favicon-novo.png" type="image/x-icon">
-  <title>Filipe Silveira · Analista &amp; Desenvolvedor de Sistemas</title>
-
+  <meta name="description" content="Filipe Silveira — Desenvolvedor Backend Júnior em transição. Node.js, TypeScript, APIs REST e PostgreSQL, com experiência prática em operações, processos e SAP MM/WM/SD." />
+  <meta property="og:title" content="Filipe Silveira · Desenvolvedor Backend" />
+  <meta property="og:description" content="Da operação ao código: APIs e sistemas construídos por quem conhece o processo de negócio por dentro." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://filipesilveira.dev" />
+  <meta property="og:image" content="https://filipesilveira.dev/src/assets/banner.jpg" />
+  <title>Filipe Silveira · Desenvolvedor Backend</title>
+  <link rel="icon" href="src/assets/avatar.jpg" type="image/jpeg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="src/css/style.css" />
-
-  <script>
-    // Tema padrão é sempre claro; só muda se o visitante já tiver escolhido escuro antes.
-    (function () {
-      var saved = localStorage.getItem('theme');
-      document.documentElement.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
-    })();
-  </script>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
-
-  <header class="nav" id="nav">
+  <header class="nav">
     <div class="nav__inner">
-      <a href="#topo" class="nav__brand">Filipe Silveira</a>
-
-      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">
-        <i class="bi bi-list"></i>
-      </button>
-
+      <a class="nav__brand" href="#topo"><img class="nav__avatar" src="src/assets/avatar.jpg" alt="" width="36" height="36" /> Filipe Silveira</a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">☰</button>
       <nav class="nav__links" id="navLinks">
-        <a href="#sobre" class="nav__link">Sobre</a>
-        <a href="#formacao" class="nav__link">Formação</a>
-        <a href="#projetos" class="nav__link">Projetos</a>
-        <a href="#trajetoria" class="nav__link">Trajetória</a>
-        <a href="#contato" class="nav__link nav__link--cta">Contato</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#stack">Stack</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a class="nav__cta" href="#contato">Contato</a>
       </nav>
     </div>
   </header>
 
-  <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro" aria-pressed="false">
-    <i class="bi bi-moon-stars theme-toggle__icon theme-toggle__icon--moon"></i>
-    <i class="bi bi-sun theme-toggle__icon theme-toggle__icon--sun"></i>
-  </button>
-
   <main id="conteudo">
-
     <!-- HERO -->
     <section class="hero" id="topo">
-      <div class="hero__inner">
-        <div class="hero__copy reveal">
-          <p class="eyebrow"><span class="status-dot"></span>Disponível para novas oportunidades</p>
-          <h1 class="hero__name">Filipe Silveira</h1>
-          <p class="hero__role">Analista e Desenvolvedor de Sistemas <span class="hero__role-sub">(Backend)</span></p>
+      <div class="container hero__grid">
+        <div>
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Aberto a oportunidades júnior / estágio em backend</p>
+          <h1>Filipe Silveira</h1>
+          <p class="hero__role">Desenvolvedor Backend <span>· Node.js &amp; TypeScript</span></p>
           <p class="hero__lede">
-            Aplico à engenharia de software a mesma disciplina que aprendi organizando operações e
-            processos no chão de fábrica — hoje transformada em APIs, automações e sistemas confiáveis.
+            Da operação ao código. Construo APIs e sistemas com a visão de quem viveu o processo
+            de negócio por dentro: anos de almoxarifado, processos e SAP antes da primeira linha
+            de código — hoje aplicados a APIs REST, banco de dados e automação.
           </p>
-
           <div class="hero__actions">
-            <a class="btn btn--primary" href="https://www.linkedin.com/in/filipesilveira-dev/" target="_blank" rel="noreferrer">
-              <i class="bi bi-linkedin"></i> LinkedIn
-            </a>
-            <a class="btn btn--ghost" href="https://github.com/FilipeSilveira-Tech" target="_blank" rel="noreferrer">
-              <i class="bi bi-github"></i> GitHub
-            </a>
-            <a class="btn btn--ghost" href="mailto:contato@filipesilveira.dev">
-              <i class="bi bi-envelope"></i> E-mail
-            </a>
+            <a class="btn btn--primary" href="#projetos">Ver projetos</a>
+            <a class="btn btn--ghost" href="https://github.com/FilipeSilvDev" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/filipesilveira-dev/" target="_blank" rel="noopener">LinkedIn</a>
           </div>
-
-          <dl class="meta-row">
-            <div class="meta-row__item">
-              <dt>Foco</dt>
-              <dd>Node.js &amp; TypeScript</dd>
-            </div>
-            <div class="meta-row__item">
-              <dt>Base</dt>
-              <dd>SQL &amp; PostgreSQL</dd>
-            </div>
-            <div class="meta-row__item">
-              <dt>Origem</dt>
-              <dd>Operações &amp; SAP MM/WM/SD</dd>
-            </div>
-          </dl>
+          <ul class="hero__facts">
+            <li><strong>11</strong><span>unidades de produção com estoque sob meu controle</span></li>
+            <li><strong>Key User</strong><span>SAP S/4HANA MM · WM · SD e projeto RFID</span></li>
+            <li><strong>ADS + Pós</strong><span>Análise e Desenvolvimento de Sistemas; Engenharia de Software em andamento</span></li>
+          </ul>
         </div>
 
-        <div class="hero__portrait reveal">
-          <div class="portrait-frame">
-            <img src="src/assets/caricatura-pixel-pequeno.png" alt="Foto de Filipe Silveira" />
+        <aside class="profile-card" aria-label="Resumo profissional">
+          <img class="profile-card__photo" src="src/assets/filipe.jpg" alt="Foto profissional de Filipe Silveira" width="640" height="640" />
+          <div>
+            <h2>Em transição, com base real</h2>
+            <p>
+              Assistente de Logística e Suprimentos desde 2021, referência em SAP na operação.
+              Agora direcionando essa experiência para desenvolvimento backend.
+            </p>
+          </div>
+          <dl class="profile-card__meta">
+            <div><dt>Foco</dt><dd>APIs REST · Node.js · TypeScript</dd></div>
+            <div><dt>Dados</dt><dd>SQL · PostgreSQL</dd></div>
+            <div><dt>Diferencial</dt><dd>Processos, estoque e SAP</dd></div>
+            <div><dt>Base</dt><dd>Minas Gerais, Brasil · remoto</dd></div>
+          </dl>
+        </aside>
+      </div>
+      <figure class="hero-banner">
+        <img src="src/assets/banner.jpg" alt="Banner de Filipe Silveira: da logística e dos processos ao desenvolvimento de software" width="1600" height="595" loading="lazy" />
+      </figure>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <p class="section__eyebrow">01 · Projetos</p>
+        <h2 class="section__title">Projetos com problema real por trás</h2>
+        <p class="section__lead">
+          Nada de projeto de vitrine: cada um nasceu de uma dor concreta — da operação,
+          da automação ou do estudo estruturado de fundamentos.
+        </p>
+
+        <div class="project-grid">
+          <article class="project-card project-card--featured">
+            <div class="project-card__top">
+              <span class="badge badge--accent">Projeto em destaque</span>
+              <span class="project-card__lang">Python</span>
+            </div>
+            <div class="project-card__thumb"><img src="src/assets/projeto-rfid.jpg" alt="Logo do projeto RFID Almoxarifado" loading="lazy" /></div>
+            <h3>RFID Almoxarifado</h3>
+            <p class="project-card__problem"><strong>Problema:</strong> gerar, codificar e imprimir etiquetas RFID de forma padronizada e rastreável no controle de ativos do almoxarifado.</p>
+            <p class="project-card__solution"><strong>Solução:</strong> sistema completo com codificação EPC de 24 caracteres (96 bits), suporte a dois layouts de etiqueta, prévia em tempo real, histórico em SQLite para auditoria e impressão RAW em impressoras Zebra/Argox. Serviu de projeto-base para o setor de TI da empresa.</p>
+            <ul class="tags">
+              <li>Python</li><li>SQLite</li><li>RFID / EPC</li><li>CustomTkinter</li><li>Impressão Zebra</li>
+            </ul>
+            <a class="project-card__link" href="https://github.com/FilipeSilvDev/RFID-Almoxarifado-Marluvas" target="_blank" rel="noopener">Ver repositório →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__top">
+              <span class="badge">Automação</span>
+              <span class="project-card__lang">JavaScript</span>
+            </div>
+            <div class="project-card__thumb"><img src="src/assets/projeto-nexo.jpg" alt="Logo do NEXO Discord Bot" loading="lazy" /></div>
+            <h3>NEXO — Discord Bot</h3>
+            <p class="project-card__problem"><strong>Problema:</strong> centralizar funcionalidades, integrações e automações de uma comunidade em um único lugar, sem virar um código impossível de manter.</p>
+            <p class="project-card__solution"><strong>Solução:</strong> bot multifuncional com arquitetura modular — comandos independentes e reutilizáveis, integração com APIs externas e base preparada para crescer por módulos.</p>
+            <ul class="tags">
+              <li>Node.js</li><li>Discord.js</li><li>APIs externas</li><li>Arquitetura modular</li>
+            </ul>
+            <a class="project-card__link" href="https://github.com/FilipeSilvDev/nexus-bot" target="_blank" rel="noopener">Ver repositório →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__top">
+              <span class="badge">Fundamentos</span>
+              <span class="project-card__lang">Java</span>
+            </div>
+            <div class="project-card__thumb project-card__thumb--mono" aria-hidden="true"><span>&lt;/&gt;</span><small>Java · POO</small></div>
+            <h3>Desafios de Estudos em Java</h3>
+            <p class="project-card__problem"><strong>Objetivo:</strong> construir base sólida de orientação a objetos, estruturas de dados e lógica — sem pular a parte que sustenta o backend.</p>
+            <p class="project-card__solution"><strong>Como:</strong> desafios progressivos com temática de RPG, cada um isolado, documentado e focado em encapsulamento, boas práticas e refatoração.</p>
+            <ul class="tags">
+              <li>Java</li><li>POO</li><li>Estruturas de dados</li><li>Documentação</li>
+            </ul>
+            <a class="project-card__link" href="https://github.com/FilipeSilvDev/desafios-de-estudos" target="_blank" rel="noopener">Ver repositório →</a>
+          </article>
+        </div>
+
+        <p class="projects__note">
+          Em construção: uma API REST de controle de estoque com Node.js, TypeScript e PostgreSQL —
+          o próximo projeto em destaque deste portfólio.
+        </p>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section section--alt" id="stack">
+      <div class="container">
+        <p class="section__eyebrow">02 · Stack</p>
+        <h2 class="section__title">O que eu uso e o que estou aprofundando</h2>
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3>Backend</h3>
+            <ul class="tags tags--lg">
+              <li>Node.js</li><li>TypeScript</li><li>JavaScript</li><li>Express</li><li>APIs REST</li><li>Swagger</li>
+            </ul>
+            <p>Foco atual de estudo e prática.</p>
+          </div>
+          <div class="stack-card">
+            <h3>Banco de dados</h3>
+            <ul class="tags tags--lg">
+              <li>PostgreSQL</li><li>SQL</li><li>MySQL</li><li>SQLite</li>
+            </ul>
+            <p>Modelagem relacional e consultas no dia a dia.</p>
+          </div>
+          <div class="stack-card">
+            <h3>Outras linguagens</h3>
+            <ul class="tags tags--lg">
+              <li>Python</li><li>Java</li><li>C#</li>
+            </ul>
+            <p>Python aplicado em projeto real; Java e C# em estudo.</p>
+          </div>
+          <div class="stack-card stack-card--accent">
+            <h3>Diferencial de negócio</h3>
+            <ul class="tags tags--lg">
+              <li>SAP S/4HANA</li><li>MM · WM · SD</li><li>SAP Fiori</li><li>RFID</li><li>Processos e POPs</li>
+            </ul>
+            <p>Experiência prática, como Key User na operação.</p>
+          </div>
+          <div class="stack-card">
+            <h3>Ferramentas</h3>
+            <ul class="tags tags--lg">
+              <li>Git</li><li>GitHub</li><li>Linux</li><li>HTML · CSS</li>
+            </ul>
+            <p>Versionamento e ambiente de desenvolvimento.</p>
           </div>
         </div>
       </div>
@@ -101,258 +191,56 @@
 
     <!-- SOBRE -->
     <section class="section" id="sobre">
-      <div class="section__inner">
-        <p class="section__eyebrow">P.01 — Sobre mim</p>
-        <h2 class="section__title">Da operação à engenharia de software</h2>
-
-        <div class="sobre__grid">
-          <div class="sobre__text">
-            <p>
-              Minha trajetória começou na base das operações, como Auxiliar de Serviços Gerais, e evoluiu
-              para a Expedição e o Almoxarifado — até me tornar referência (Key User) no sistema SAP,
-              nos módulos MM, WM e SD. Nesse caminho, aprendi a mapear rotinas, padronizar processos e
-              lidar diretamente com auditorias e fornecedores.
-            </p>
-            <p>
-              Essa vivência prática me deu um repertório pouco comum entre desenvolvedores: entendo a
-              dor do usuário final e os gargalos reais de um processo de negócio antes mesmo de escrever
-              a primeira linha de código. Hoje, canalizo essa visão para construir back-ends organizados,
-              APIs previsíveis e automações que resolvem problemas de verdade — não apenas exercícios
-              de código.
-            </p>
-            <p>
-              Atualmente estou em transição de carreira: formado em Análise e Desenvolvimento de Sistemas
-              e cursando Pós-Graduação em Engenharia de Software, aprofundando arquitetura, boas práticas e construção de
-              sistemas backend.
-            </p>
-          </div>
-
-          <div class="sobre__path" aria-label="Linha do tempo resumida da transição de carreira">
-            <div class="path-node">
-              <span class="path-node__year">2021</span>
-              <span class="path-node__label">Operação</span>
-            </div>
-            <span class="path-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
-            <div class="path-node">
-              <span class="path-node__year">2023</span>
-              <span class="path-node__label">Processos &amp; SAP</span>
-            </div>
-            <span class="path-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
-            <div class="path-node path-node--accent">
-              <span class="path-node__year">2026</span>
-              <span class="path-node__label">Backend &amp; Software</span>
-            </div>
-          </div>
+      <div class="container about-grid">
+        <div>
+          <p class="section__eyebrow">03 · Sobre</p>
+          <h2 class="section__title">Entendo a dor do usuário antes de escrever o código</h2>
+          <p>
+            Minha trajetória começou na base da operação e evoluiu até me tornar referência
+            (Key User) no SAP, nos módulos MM, WM e SD. Nesse caminho, aprendi a mapear rotinas,
+            padronizar processos, lidar com auditorias e fornecedores — e a enxergar onde um
+            sistema ajuda ou atrapalha quem está na ponta.
+          </p>
+          <p>
+            Hoje canalizo essa visão para o backend: APIs previsíveis, regras de negócio bem
+            modeladas e automações que resolvem problema de verdade. Sou formado em Análise e
+            Desenvolvimento de Sistemas e curso pós-graduação em Engenharia de Software.
+          </p>
         </div>
-
-        <div class="stat-row">
-          <div class="stat">
-            <strong>3+ anos</strong>
-            <span>de experiência prática em operações e processos</span>
-          </div>
-          <div class="stat">
-            <strong>SAP MM · WM · SD</strong>
-            <span>atuação como Key User em módulos de logística</span>
-          </div>
-          <div class="stat">
-            <strong>2026</strong>
-            <span>graduado em Análise e Desenvolvimento de Sistemas</span>
-          </div>
-        </div>
+        <ul class="about-points">
+          <li><strong>Visão de processo</strong><span>Entendo o problema de negócio antes de pensar na solução técnica.</span></li>
+          <li><strong>Validação antes de publicar</strong><span>Experiência com testes de hotfix e updates em ambiente real.</span></li>
+          <li><strong>Dados no dia a dia</strong><span>Análise de estoque e grandes volumes de informação para decidir.</span></li>
+          <li><strong>Treinamento e suporte</strong><span>Referência interna para usuários do sistema na operação.</span></li>
+        </ul>
       </div>
     </section>
 
-    <!-- FORMAÇÃO -->
-    <section class="section section--alt" id="formacao">
-      <div class="section__inner">
-        <p class="section__eyebrow">P.02 — Formação</p>
-        <h2 class="section__title">Educação e cursos</h2>
-
-        <h3 class="subgroup-title">Faculdade</h3>
-        <div class="edu-grid">
-          <div class="edu-card">
-            <div class="edu-card__top">
-              <span class="tag tag--done">Concluído</span>
-              <span class="mono-date">2024 – 2026</span>
-            </div>
-            <h4>Análise e Desenvolvimento de Sistemas</h4>
-            <p class="edu-card__inst">UNOPAR</p>
-          </div>
-
-          <div class="edu-card">
-            <div class="edu-card__top">
-              <span class="tag tag--progress">Em andamento</span>
-              <span class="mono-date">Início 2026</span>
-            </div>
-            <h4>Engenharia de Software</h4>
-            <p class="edu-card__inst">Estácio</p>
-          </div>
-        </div>
-
-        <h3 class="subgroup-title">Cursos</h3>
-        <div class="course-list">
-          <div class="course-item">
-            <div class="course-item__head">
-              <h4>Desenvolvimento Web Completo</h4>
-              <span class="mono-date">118,5h · Udemy</span>
-            </div>
-            <div class="tags-row">
-              <span class="tag">HTML5</span>
-              <span class="tag">CSS3</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">Bootstrap</span>
-              <span class="tag">ES6</span>
-              <span class="tag">MySQL</span>
-              <span class="tag">API</span>
-            </div>
-          </div>
-
-          <div class="course-item">
-            <div class="course-item__head">
-              <h4>SAP MM — Gerenciamento de Materiais</h4>
-              <span class="mono-date">5,4h · Udemy</span>
-            </div>
-            <div class="tags-row">
-              <span class="tag">Dados Mestres de Materiais</span>
-              <span class="tag">Pedidos de Compra</span>
-              <span class="tag">Entrada de Mercadorias</span>
-              <span class="tag">Fluxo de Mercadoria</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJETOS -->
-    <section class="section" id="projetos">
-      <div class="section__inner">
-        <p class="section__eyebrow">P.03 — Projetos</p>
-        <h2 class="section__title">Projetos em destaque</h2>
-
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-card__thumb">
-              <img src="src/assets/rfid-marluvas-logo.png" alt="Controle de Almoxarifado via RFID" loading="lazy" />
-            </div>
-            <div class="project-card__body">
-              <h3>Controle de Ativos c/ RFID</h3>
-              <p>Software em Python para integração e impressão de etiquetas RFID Zebra (Protótipo).</p>
-              <div class="tags-row">
-                <span class="tag">Python</span>
-                <span class="tag">RFID</span>
-                <span class="tag">Tkinter</span>
-              </div>
-              <a class="btn btn--ghost btn--block" href="https://github.com/FilipeSilveira-Tech/RFID-Almoxarifado-Marluvas" target="_blank" rel="noopener">
-                <i class="bi bi-github"></i> Ver repositório
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__thumb">
-              <img src="src/assets/capa-teste.png" alt="Portfólio Profissional Web" loading="lazy" />
-            </div>
-            <div class="project-card__body">
-              <h3>Portfólio Profissional Web</h3>
-              <p>Este site: interface leve e responsiva construída para apresentar trajetória, formação e projetos, sem frameworks pesados.</p>
-              <div class="tags-row">
-                <span class="tag">HTML5</span>
-                <span class="tag">CSS3</span>
-                <span class="tag">JavaScript</span>
-              </div>
-              <a class="btn btn--ghost btn--block" href="https://github.com/FilipeSilveira-Tech/portfolio-web.io" target="_blank" rel="noopener">
-                <i class="bi bi-github"></i> Ver repositório
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__thumb">
-              <img src="src/assets/NC-Control-Logo.png" alt="não conformidade control" loading="lazy" width="90" />
-            </div>
-            <div class="project-card__body">
-              <h3>NC Control</h3>
-              <p>Sistema desenvolvido para otimizar, centralizar e rastrear a gestão de divergências no recebimento de materiais de almoxarifado.</p>
-              <div class="tags-row">
-                <span class="tag">HTML</span>
-                <span class="tag">Javascript</span>
-                <span class="tag">IndexDB</span>
-              </div>
-              <a class="btn btn--ghost btn--block" href="https://github.com/FilipeSilveira-Tech/Gestor-de-Divergencias" target="_blank" rel="noopener">
-                <i class="bi bi-github"></i> Ver repositório
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__thumb">
-              <img src="src/assets/avatar-bot.png" alt="nexo discord bot" loading="lazy" width="60" />
-            </div>
-            <div class="project-card__body">
-              <h3>NEXO Discord Bot</h3>
-              <p>Um bot multifuncional para Discord, desenvolvido com foco em integração, automação e extensibilidade. </p>
-              <div class="tags-row">
-                <span class="tag">Discord.js</span>
-                <span class="tag">Javascript</span>
-                <span class="tag">SQLite / SQLite3</span>
-              </div>
-              <a class="btn btn--ghost btn--block" href="https://github.com/FilipeSilvDev/nexus-bot" target="_blank" rel="noopener">
-                <i class="bi bi-github"></i> Ver repositório
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- TRAJETÓRIA -->
-    <section class="section section--alt" id="trajetoria">
-      <div class="section__inner">
-        <p class="section__eyebrow">P.04 — Histórico profissional</p>
-        <h2 class="section__title">Minha trajetória</h2>
-
+    <!-- EXPERIÊNCIA -->
+    <section class="section section--alt" id="experiencia">
+      <div class="container">
+        <p class="section__eyebrow">04 · Experiência e formação</p>
+        <h2 class="section__title">Trajetória resumida</h2>
         <ol class="timeline">
-          <li class="timeline__item">
-            <span class="timeline__marker"></span>
-            <div class="timeline__card">
-              <div class="timeline__head">
-                <h3>Início de carreira</h3>
-                <span class="mono-date">2021 – 2022</span>
-              </div>
-              <p>Entrada como Auxiliar de Serviços Gerais. Base para disciplina, organização e visão completa das etapas de suporte de uma grande operação.</p>
+          <li>
+            <span class="timeline__date">2023 — atual</span>
+            <div>
+              <h3>Assistente de Logística e Suprimentos · Marluvas</h3>
+              <p>Controle de estoque para 11 unidades de produção, Key User SAP MM/WM/SD, participação no projeto de RFID integrado ao SAP, padronização de processos (POPs e fluxogramas), inventários, auditorias e treinamentos internos.</p>
             </div>
           </li>
-
-          <li class="timeline__item">
-            <span class="timeline__marker"></span>
-            <div class="timeline__card">
-              <div class="timeline__head">
-                <h3>Operações e Expedição Logística</h3>
-                <span class="mono-date">2022 – 2023</span>
-              </div>
-              <p>Movimentação física de mercadorias, expedição de pedidos, conferência de documentação fiscal e conciliação de estoques.</p>
+          <li>
+            <span class="timeline__date">2021 — 2023</span>
+            <div>
+              <h3>Operações e expedição logística · Marluvas</h3>
+              <p>Expedição, almoxarifado, conferência e conciliação de estoques — a base prática que hoje vira requisito de sistema.</p>
             </div>
           </li>
-
-          <li class="timeline__item">
-            <span class="timeline__marker"></span>
-            <div class="timeline__card">
-              <div class="timeline__head">
-                <h3>Key User SAP &amp; Gestão de Almoxarifado</h3>
-                <span class="mono-date">2023 – 2026</span>
-              </div>
-              <p>Referência nos módulos SAP MM, WM e SD: mapeamento de rotinas, parametrização operacional, auditoria de inventário e suporte a processos logísticos.</p>
-            </div>
-          </li>
-
-          <li class="timeline__item timeline__item--active">
-            <span class="timeline__marker"></span>
-            <div class="timeline__card">
-              <div class="timeline__head">
-                <h3>Desenvolvimento Backend &amp; Transição de Carreira</h3>
-                <span class="tag tag--done">Atual</span>
-              </div>
-              <p>Foco em engenharia de software, arquitetura de sistemas e desenvolvimento backend, aliado à continuidade dos estudos em Engenharia de Software.</p>
+          <li>
+            <span class="timeline__date">Formação</span>
+            <div>
+              <h3>Análise e Desenvolvimento de Sistemas · Pós em Engenharia de Software</h3>
+              <p>Graduação concluída (UNOPAR) e pós-graduação em andamento (Estácio). Cursos complementares em Desenvolvimento Web e SAP MM.</p>
             </div>
           </li>
         </ol>
@@ -360,38 +248,35 @@
     </section>
 
     <!-- CONTATO -->
-    <section class="section" id="contato">
-      <div class="section__inner section__inner--center">
-        <p class="section__eyebrow">P.05 — Contato</p>
-        <h2 class="section__title">Vamos conversar</h2>
+    <section class="section contact" id="contato">
+      <div class="container">
+        <p class="section__eyebrow">05 · Contato</p>
+        <h2 class="section__title">Vamos conversar?</h2>
         <p class="section__lead">
-          Estou disponível para novas oportunidades em Desenvolvimento Backend e Análise de Sistemas.
+          Busco minha primeira oportunidade como desenvolvedor backend (júnior ou estágio),
+          remota ou em Minas Gerais. Se o seu time precisa de alguém que entende de sistema
+          e de processo, me chama.
         </p>
-
         <div class="contact-grid">
           <a class="contact-card" href="mailto:contato@filipesilveira.dev">
-            <i class="bi bi-envelope-at-fill"></i>
-            <h3>E-mail</h3>
-            <span>contato@filipesilveira.dev</span>
+            <span>E-mail</span><strong>contato@filipesilveira.dev</strong>
           </a>
-          <a class="contact-card" href="https://github.com/FilipeSilvDev" target="_blank" rel="noreferrer">
-            <i class="bi bi-github"></i>
-            <h3>GitHub</h3>
-            <span>FilipeSilveira-Tech</span>
+          <a class="contact-card" href="https://github.com/FilipeSilvDev" target="_blank" rel="noopener">
+            <span>GitHub</span><strong>github.com/FilipeSilvDev</strong>
           </a>
-          <a class="contact-card" href="https://www.linkedin.com/in/filipesilveira-dev/" target="_blank" rel="noreferrer">
-            <i class="bi bi-linkedin"></i>
-            <h3>LinkedIn</h3>
-            <span>filipesilveira-dev</span>
+          <a class="contact-card" href="https://www.linkedin.com/in/filipesilveira-dev/" target="_blank" rel="noopener">
+            <span>LinkedIn</span><strong>in/filipesilveira-dev</strong>
           </a>
         </div>
       </div>
     </section>
-
   </main>
 
   <footer class="footer">
-    <p>&copy; 2026 Filipe Silveira</p>
+    <div class="container footer__inner">
+      <span>© <span id="year">2026</span> Filipe Silveira</span>
+      <span class="footer__mono">filipesilveira.dev · HTML, CSS e JavaScript, sem framework pesado</span>
+    </div>
   </footer>
 
   <script src="src/js/script.js"></script>
