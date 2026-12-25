@@ -73,7 +73,9 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.15}
 .project-card h3{font-size:1.3rem}
 .project-card p{color:var(--muted);font-size:.95rem}
 .project-card p strong{color:var(--text)}
+.project-card__links{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 20px}
 .project-card__link{margin-top:auto;font-weight:600;color:var(--accent);padding-top:8px}
+.project-card__links .project-card__link{margin-top:0}
 .project-card__link:hover{text-decoration:underline}
 .tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .tags li{font-size:.8rem;background:var(--surface-2);border:1px solid var(--border);padding:4px 11px;border-radius:999px;color:var(--muted)}
